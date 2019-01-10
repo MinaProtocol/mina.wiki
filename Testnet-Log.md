@@ -11,7 +11,7 @@ Upcoming Work:
 
 ***
 Date: 2019-01-10 Thursday
-Code: 0.1.27058-CI
-CI: https://circleci.com/gh/CodaProtocol/coda/27058
-PR: https://github.com/CodaProtocol/coda/pull/1391
+* Code: 0.1.27058-CI
+* CI: https://circleci.com/gh/CodaProtocol/coda/27058
+* PR: https://github.com/CodaProtocol/coda/pull/1391
 
