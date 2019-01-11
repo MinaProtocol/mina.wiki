@@ -4,7 +4,7 @@ Current Know Issues:
  - rocksdb lib external (not static, using symlink hack against 5.8 libs)
 
 Upcoming Work:
- - presentation of work tree to track transactions and snarks as they happen
+ - presentation of work tree to track transactions and snarks as they happen [Viva](https://github.com/anvaka/VivaGraphJS)
  - Migrate to postake testing and deprecate posig
  - testsuite driven tests
  - weekly/nightly results report
