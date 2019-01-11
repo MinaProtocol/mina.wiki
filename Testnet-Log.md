@@ -17,6 +17,7 @@ Date: 2019-01-10 Thursday
 * CI: https://circleci.com/gh/CodaProtocol/coda/27058
 * PR: https://github.com/CodaProtocol/coda/pull/1391
 * Settings: CODA_PROPOSAL_INTERVAL=60000 OMP_NUM_THREADS=16
+* Hardware: closet
 
 Ran for over an hour. Added ~20 accounts, no lost transactions.
 
