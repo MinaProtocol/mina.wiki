@@ -11,6 +11,34 @@ Upcoming Work:
 
 Newest First (changelog style)
 
+
+***
+Date: 2019-01-11 Friday
+
+Wrote some simple wrappers to test/validate transactions (using python wrapper lib)
+
+actual output:
+```
+Block Count: 1436
+Sending 85 to KLo3BGRsLEtxj3db3DRkd3u2EUPCyrU61XVr86vqu3PmZcfuQfgAAAAB
+Running: coda client send-payment -amount 85 -privkey-path /home/jkrauska/testfu/secrets/high -receiver KLo3BGRsLEtxj3db3DRkd3u2EUPCyrU61XVr86vqu3PmZcfuQfgAAAAB
+Result: Successfully enqueued payment in pool
+Receipt_chain_hash: KG1jZrQVKmaMaFjMdds1ZfvVEAFac/ABmX46yOoDuRaadqJRRjcAAAA=
+
+Previous balance: 50
+Expected balance: 135
+...
+Found: 135
+Time Elapsed: 00:01:27
+Block Count: 1438
+```
+
+* Code: 0.1.27630-CI
+* https://circleci.com/gh/CodaProtocol/coda/27630
+
+Awesome new CLI output: ```coda client snark-job-list```  shows current state of snark pool. 
+
+
 ***
 Date: 2019-01-10 Thursday
 * Code: 0.1.27058-CI
