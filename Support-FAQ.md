@@ -8,13 +8,13 @@ Collection of frequently asked questions about coda and testnets.
 **Q:** What is the difference between seed daemon, proposer daemon and snark daemon?
 
 **A:**
-In a simple test cluster, you need a few basic components to function. (seed, proposer, snarker) These can all run on the same machine for very simple testing.
+In a simple test cluster, you need a few basic components for the network to bootstrap and proceed. (seed, proposer, snarker) These can all run on the same machine for very simple testing.
 
 The seed daemon is used to bootstrap the DHT peer discovery network. It is used as an initial central connection point to learn about other nodes on the network.  In the mainnet, several seeds should be maintained all around the globe by the bigger community.
 
 The proposer daemon is needed to propose new blocks (move the network forward).  It collects transactions and proposes new blocks containing those transactions. This type of node will also do snark operations on the block and needs good compute capabilities.
 
-The snark daemon is needed to processes and 'sign' each transaction and then merge proofs that 'sign' multiple transactions. This node is very compute intensive. There's a trade off in scaling where more cores give faster wall clock time, but less efficient overall computation.  In initial testing, we have found it's better to limit each snark worker to 8 cores. (different hardware may behave differently)
+The snark daemon is needed to processes and 'prove' each transaction and then merge proofs that 'prove' multiple transactions (recursive snarks). This node is very compute intensive. There's a trade off in scaling where more cores give faster wall clock time, but less efficient overall computation.  In initial testing, we have found it's better to limit each snark worker to 8 cores. (different hardware may behave differently)
 
 ***
 
