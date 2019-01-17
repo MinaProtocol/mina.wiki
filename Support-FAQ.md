@@ -20,7 +20,7 @@ The snark daemon is needed to processes and 'sign' each transaction and then mer
 
 **Q:** How do I measure snark performance.
 
-**A:** There's a profiler that can give some scaling guidance to better guide what type of hardware is best for snarking.
+**A:** There's a profiler that can give some scaling guidance to better guide hardware choices for snarking.
 
 ```coda transaction-snark-profiler```
 
