@@ -11,6 +11,24 @@ Upcoming Work:
 
 Newest First (changelog style)
 
+***
+Template:
+Date: 2019-XX-XX Dayofweek
+* Code: 0.1
+* CI: https://circleci.com/gh/CodaProtocol/coda/
+* PR: https://github.com/CodaProtocol/coda/pull/1440
+* Settings: CODA_PROPOSAL_INTERVAL=60000 OMP_NUM_THREADS=16
+* Hardware: closet
+
+***
+Date: 2019-01-17 Thursday
+* Code: 0.1.28496-CI
+* CI: https://circleci.com/gh/CodaProtocol/coda/28496
+* PR: https://github.com/CodaProtocol/coda/pull/xxxx
+* Settings: CODA_PROPOSAL_INTERVAL=60000 OMP_NUM_THREADS=16
+* Hardware: closet
+
+
 
 ***
 Date: 2019-01-11 Friday
