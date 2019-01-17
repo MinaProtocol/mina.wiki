@@ -22,12 +22,12 @@ The snark daemon is needed to processes and 'prove' each transaction and then me
 
 **A:** There's a profiler that can give some scaling guidance to better guide hardware choices for snarking.
 
-```coda transaction-snark-profiler```
+`coda transaction-snark-profiler`
 
 The final output number in seconds represents multiple snark operations, but should ideally be less than half of your CODA_PROPOSAL_INTERVAL.
 
 You can limit the number of threads by setting the OMP_NUM_THREADS environment variable.
-```export OMP_NUM_THREADS=8``
+`export OMP_NUM_THREADS=8`
 
 ***
 
@@ -36,6 +36,22 @@ You can limit the number of threads by setting the OMP_NUM_THREADS environment v
 **A:** In our testnets we usually set this value to 60000 (60 seconds). This has each block advertised on a minute boundary which is very helpful for humans to debug/track/monitor. Our main net should be much faster, but requires more snarking capacity to complete.
 
 ***
+
+**Q:** How do I know if the daemon is working?
+
+**A:** A quick way to check if your daemon is running is to have the client send a status request.
+`coda client status -daemon-port 8301` (default port is 8301) 
+
+This will report on how your current daemon sees the network.  Important things to look at are the list of Peers (other connected nodes) and the block count. (you want to make sure blocks are increasing every proposal interval)
+
+The other thing to check is for a `coda.log` file in your config directory.  It captures daemon STDOUT and STDERR and is the best place to look if the daemon isn't responding and may have stopped.
+
+
+***
+**Q:**
+
+**A:**
+
 
 
 
