@@ -8,7 +8,7 @@ Collection of frequently asked questions about coda and testnets.
 **Q:** What is the difference between seed daemon, proposer daemon and snark daemon?
 
 **A:**
-In a simple test cluster, you need a few basic components to function. (seed, proposer, snarker)
+In a simple test cluster, you need a few basic components to function. (seed, proposer, snarker) These can all run on the same machine for very simple testing.
 
 The seed daemon is used to bootstrap the DHT peer discovery network. It is used as an initial central connection point to learn about other nodes on the network.  In the mainnet, several seeds should be maintained all around the globe by the bigger community.
 
