@@ -5,9 +5,9 @@ Collection of frequently asked questions about coda and testnets.
 
 ## Testnet Questions
 
-Q: What is the difference between seed daemon, proposer daemon and snark daemon?
+**Q:** What is the difference between seed daemon, proposer daemon and snark daemon?
 
-A:
+**A:**
 In a simple test cluster, you need a few basic components to function. (seed, proposer, snarker)
 
 The seed daemon is used to bootstrap the DHT peer discovery network. It is used as an initial central connection point to learn about other nodes on the network.  In the mainnet, several seeds should be maintained all around the globe by the bigger community.
@@ -18,9 +18,9 @@ The snark daemon is needed to processes and 'sign' each transaction and then mer
 
 ***
 
-Q: How do I measure snark performance.
+**Q:** How do I measure snark performance.
 
-A: There's a profiler that can give some scaling guidance to better guide what type of hardware is best for snarking.
+**A:** There's a profiler that can give some scaling guidance to better guide what type of hardware is best for snarking.
 
 ```coda transaction-snark-profiler```
 
@@ -31,9 +31,9 @@ You can limit the number of threads by setting the OMP_NUM_THREADS environment v
 
 ***
 
-Q: What should I set my CODA_PROPOSAL_INTERVAL to?
+**Q:** What should I set my CODA_PROPOSAL_INTERVAL to?
 
-A: In our testnets we usually set this value to 60000 (60 seconds). This has each block advertised on a minute boundary which is very helpful for humans to debug/track/monitor. Our main net should be much faster, but requires more snarking capacity to complete.
+**A:** In our testnets we usually set this value to 60000 (60 seconds). This has each block advertised on a minute boundary which is very helpful for humans to debug/track/monitor. Our main net should be much faster, but requires more snarking capacity to complete.
 
 ***
 
