@@ -1,7 +1,7 @@
 This page is meant to be a living log of coda testnet deployments, tests and results.
 
-Current Know Issues:
- - rocksdb lib external (not static, using symlink hack against 5.8 libs)
+Current Known Issues:
+ - [number_of_accounts keeps growing](https://github.com/CodaProtocol/coda/issues/1464)
 
 Upcoming Work:
  - presentation of work tree to track transactions and snarks as they happen [Viva](https://github.com/anvaka/VivaGraphJS)
@@ -27,8 +27,6 @@ Date: 2019-01-17 Thursday
 * PR: https://github.com/CodaProtocol/coda/pull/xxxx
 * Settings: CODA_PROPOSAL_INTERVAL=60000 OMP_NUM_THREADS=16
 * Hardware: closet
-
-
 
 ***
 Date: 2019-01-11 Friday
