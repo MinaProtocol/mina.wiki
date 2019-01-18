@@ -20,6 +20,10 @@ Date: 2019-XX-XX Dayofweek
 * Settings: CODA_PROPOSAL_INTERVAL=60000 OMP_NUM_THREADS=16
 * Hardware: closet
 
+Found bug with number_of_accounts tracking
+
+Automated transaction verification for existing and new accounts.
+
 ***
 Date: 2019-01-17 Thursday
 * Code: 0.1.28496-CI
