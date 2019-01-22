@@ -48,9 +48,36 @@ The other thing to check is for a `coda.log` file in your config directory.  It 
 
 
 ***
-**Q:**
+**Q:** How do I figure out the command line options?
 
-**A:**
+**A:** You can see all the current options for a command by using the keyword 'help' in your cli.
+
+eg. `coda client help` currently shows:
+```
+Lightweight client process
+
+  coda client SUBCOMMAND
+
+=== subcommands ===
+
+  batch-send-payments        send multiple payments from a file
+  constraint-system-digests  Print the md5 digest of each SNARK constraint
+                             system
+  dump-keypair               Print out a keypair from a private key file
+  dump-ledger                Print the ledger with given merkle root as a sexp
+  generate-keypair           Generate a new public-key/private-key pair
+  get-balance                Get balance associated with an address
+  get-nonce                  Get the current nonce for an account
+  get-public-keys            Get public keys
+  prove-payment              Generate a proof of a sent payment
+  send-payment               Send payment to an address
+  snark-job-list             List of snark jobs in JSON format
+  status                     Get running daemon status
+  status-clear-hist          Clear histograms reported in status
+  stop-daemon                Stop the daemon
+  wrap-key                   Wrap a private key into a private key file
+  help                       explain a given subcommand (perhaps recursively)
+```
 
 
 
