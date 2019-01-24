@@ -5,6 +5,7 @@ Collection of frequently asked questions about coda and testnets.
 
 ## Testnet Questions
 
+### Seed Proposer Snark
 **Q:** [What is the difference between seed daemon, proposer daemon and snark daemon?](#seedproposersnark)
 
 **A:**
@@ -79,7 +80,7 @@ Lightweight client process
   help                       explain a given subcommand (perhaps recursively)
 ```
 
-***
+*** MiniCluster
 **Q:** [How do I start a mini test cluster?](#clusterstart)
 
 **A:** Here is a simple bash script to help initiate a trivial test cluster.
