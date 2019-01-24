@@ -5,7 +5,7 @@ Collection of frequently asked questions about coda and testnets.
 
 ## Testnet Questions
 
-**Q:** What is the difference between seed daemon, proposer daemon and snark daemon?
+**Q:** [What is the difference between seed daemon, proposer daemon and snark daemon?](#seedproposersnark)
 
 **A:**
 In a simple test cluster, you need a few basic components for the network to bootstrap and proceed. (seed, proposer, snarker) These can all run on the same machine for very simple testing.
@@ -18,7 +18,7 @@ The snark daemon is needed to processes and 'prove' each transaction and then me
 
 ***
 
-**Q:** How do I measure snark performance?
+**Q:** [How do I measure snark performance?](#snark_performance)
 
 **A:** There's a profiler that can give some scaling guidance to better guide hardware choices for snarking.
 
@@ -31,13 +31,13 @@ You can limit the number of threads by setting the OMP_NUM_THREADS environment v
 
 ***
 
-**Q:** What should I set my CODA_PROPOSAL_INTERVAL to?
+**Q:** [What should I set my CODA_PROPOSAL_INTERVAL to?](#proposal_interval)
 
 **A:** In our testnets we usually set this value to 60000 (60 seconds). This has each block advertised on a minute boundary which is very helpful for humans to debug/track/monitor. Our main net should be much faster, but requires more snarking capacity to complete.
 
 ***
 
-**Q:** How do I know if the daemon is working?
+**Q:** [How do I know if the daemon is working?](#daemon_debug)
 
 **A:** A quick way to check if your daemon is running is to have the client send a status request.
 `coda client status -daemon-port 8301` (default port is 8301) 
@@ -48,7 +48,7 @@ The other thing to check is for a `coda.log` file in your config directory.  It 
 
 
 ***
-**Q:** How do I figure out the command line options?
+**Q:** [How do I figure out the command line options?](#clihelp)
 
 **A:** You can see all the current options for a command by using the keyword 'help' in your cli.
 
@@ -80,7 +80,7 @@ Lightweight client process
 ```
 
 ***
-**Q:** How do I start a mini test cluster?
+**Q:** [How do I start a mini test cluster?](#clusterstart)
 
 **A:** Here is a simple bash script to help initiate a trivial test cluster.
 
