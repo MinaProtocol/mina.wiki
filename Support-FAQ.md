@@ -31,7 +31,7 @@ You can limit the number of threads by setting the OMP_NUM_THREADS environment v
 
 ***
 
-**Q:** [What should I set my CODA_PROPOSAL_INTERVAL to?](#proposal_interval)
+**Q:** [What should I set my CODA_PROPOSAL_INTERVAL to?](#proposal-interval)
 
 **A:** In our testnets we usually set this value to 60000 (60 seconds). This has each block advertised on a minute boundary which is very helpful for humans to debug/track/monitor. Our main net should be much faster, but requires more snarking capacity to complete.
 
@@ -80,7 +80,7 @@ Lightweight client process
 ```
 
 ***
-**Q:** [How do I start a mini test cluster?](#clusterstart)
+**Q:** [How do I start a mini test cluster?](#cluster-start)
 
 **A:** Here is a simple bash script to help initiate a trivial test cluster.
 
