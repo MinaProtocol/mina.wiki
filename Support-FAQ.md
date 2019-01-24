@@ -6,7 +6,7 @@ Collection of frequently asked questions about coda and testnets.
 ## Testnet Questions
 
 ### Seed Proposer Snark
-**Q:** [What is the difference between seed daemon, proposer daemon and snark daemon?](#seedproposersnark)
+**Q:** What is the difference between seed daemon, proposer daemon and snark daemon?
 
 **A:**
 In a simple test cluster, you need a few basic components for the network to bootstrap and proceed. (seed, proposer, snarker) These can all run on the same machine for very simple testing.
@@ -18,8 +18,8 @@ The proposer daemon is needed to propose new blocks (move the network forward). 
 The snark daemon is needed to processes and 'prove' each transaction and then merge proofs that 'prove' multiple transactions (recursive snarks). This node is very compute intensive. There's a trade off in scaling where more cores give faster wall clock time, but less efficient overall computation.  In initial testing, we have found it's better to limit each snark worker to 8 cores. (different hardware may behave differently)
 
 ***
-
-**Q:** [How do I measure snark performance?](#snarkperformance)
+### Snark Performance
+**Q:** How do I measure snark performance?
 
 **A:** There's a profiler that can give some scaling guidance to better guide hardware choices for snarking.
 
@@ -31,14 +31,14 @@ You can limit the number of threads by setting the OMP_NUM_THREADS environment v
 `export OMP_NUM_THREADS=8`
 
 ***
-
+### Proposal Interval
 **Q:** [What should I set my CODA_PROPOSAL_INTERVAL to?](#proposalinterval)
 
 **A:** In our testnets we usually set this value to 60000 (60 seconds). This has each block advertised on a minute boundary which is very helpful for humans to debug/track/monitor. Our main net should be much faster, but requires more snarking capacity to complete.
 
 ***
-
-**Q:** [How do I know if the daemon is working?](#daemondebug)
+### Debuging The Daemon
+**Q:** How do I know if the daemon is working?
 
 **A:** A quick way to check if your daemon is running is to have the client send a status request.
 `coda client status -daemon-port 8301` (default port is 8301) 
@@ -47,9 +47,9 @@ This will report on how your current daemon sees the network.  Important things 
 
 The other thing to check is for a `coda.log` file in your config directory.  It captures daemon STDOUT and STDERR and is the best place to look if the daemon isn't responding and may have stopped.
 
-
 ***
-**Q:** [How do I figure out the command line options?](#clihelp)
+### CLI Help
+**Q:** How do I figure out the command line options?
 
 **A:** You can see all the current options for a command by using the keyword 'help' in your cli.
 
@@ -81,7 +81,7 @@ Lightweight client process
 ```
 
 ### MiniCluster
-**Q:** [How do I start a mini test cluster?](#clusterstart)
+**Q:** How do I start a mini test cluster?
 
 **A:** Here is a simple bash script to help initiate a trivial test cluster.
 
