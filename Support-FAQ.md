@@ -18,7 +18,7 @@ The snark daemon is needed to processes and 'prove' each transaction and then me
 
 ***
 
-**Q:** [How do I measure snark performance?](#snark_performance)
+**Q:** [How do I measure snark performance?](#snarkperformance)
 
 **A:** There's a profiler that can give some scaling guidance to better guide hardware choices for snarking.
 
@@ -31,13 +31,13 @@ You can limit the number of threads by setting the OMP_NUM_THREADS environment v
 
 ***
 
-**Q:** [What should I set my CODA_PROPOSAL_INTERVAL to?](#proposal-interval)
+**Q:** [What should I set my CODA_PROPOSAL_INTERVAL to?](#proposalinterval)
 
 **A:** In our testnets we usually set this value to 60000 (60 seconds). This has each block advertised on a minute boundary which is very helpful for humans to debug/track/monitor. Our main net should be much faster, but requires more snarking capacity to complete.
 
 ***
 
-**Q:** [How do I know if the daemon is working?](#daemon_debug)
+**Q:** [How do I know if the daemon is working?](#daemondebug)
 
 **A:** A quick way to check if your daemon is running is to have the client send a status request.
 `coda client status -daemon-port 8301` (default port is 8301) 
@@ -80,7 +80,7 @@ Lightweight client process
 ```
 
 ***
-**Q:** [How do I start a mini test cluster?](#cluster-start)
+**Q:** [How do I start a mini test cluster?](#clusterstart)
 
 **A:** Here is a simple bash script to help initiate a trivial test cluster.
 
