@@ -79,6 +79,56 @@ Lightweight client process
   help                       explain a given subcommand (perhaps recursively)
 ```
 
+***
+**Q:** How do I start a mini test cluster?
 
+**A:** Here is a simple bash script to help initiate a trivial test cluster.
+
+It may quickly go out of date, so consider it a work in progress.
+
+
+```bash
+#!/bin/bash
+
+killall coda coda-kademlia exe
+sleep 1
+export CODA_PROPOSAL_INTERVAL=60000
+PORT=8300
+COMMON=" -txn-capacity 8 -ip 127.0.0.1"
+
+while [ $PORT -lt 8600 ]
+do
+    CONFDIR="/home/codademo/conf-$PORT"
+
+    rm -rf $CONFDIR
+
+    CLIENT=$(($PORT + 1))
+    EXTERNAL=$(($PORT + 2))
+    PEER=$(($PORT + 3))
+    REST=$(($PORT + 10))
+
+    PORTARGS="-client-port $CLIENT -external-port $EXTERNAL -rest-port $REST"
+
+    if [ $PORT -eq 8300 ]; then
+        echo "Starting seed on port $CLIENT"
+        EXTRAARGS=""
+        coda daemon $EXTRAARGS $COMMON $PORTARGS -config-directory $CONFDIR > log-$PORT.txt &
+        SLEEPTIME=10
+        echo "Sleeping $SLEEPTIME"
+        sleep $SLEEPTIME
+    elif [ $PORT -eq 8400 ]; then
+        echo "Staring proposer on port $CLIENT"
+        EXTRAARGS="-propose-key secrets/high -peer 127.0.0.1:8303"
+        coda daemon $EXTRAARGS $COMMON $PORTARGS -config-directory $CONFDIR > log-$PORT.txt &
+    elif [ $PORT -eq 8500 ]; then
+    echo "Staring snarker on port $CLIENT"
+        EXTRAARGS="-run-snark-worker KNQxdQ2zGPN+xbEinl9//vVvVxIvI/I6UCXiYCj3Bu66afuhDHkBAAAA -peer 127.0.0.1:8303"
+        coda daemon $EXTRAARGS $COMMON $PORTARGS -config-directory $CONFDIR > log-$PORT.txt &
+    fi
+    let PORT=PORT+100
+done
+
+sleep infinity
+```
 
 
