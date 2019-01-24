@@ -80,7 +80,7 @@ Lightweight client process
   help                       explain a given subcommand (perhaps recursively)
 ```
 
-*** MiniCluster
+### MiniCluster
 **Q:** [How do I start a mini test cluster?](#clusterstart)
 
 **A:** Here is a simple bash script to help initiate a trivial test cluster.
