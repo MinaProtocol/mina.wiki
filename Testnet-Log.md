@@ -1,24 +1,31 @@
 This page is meant to be a living log of coda testnet deployments, tests and results.
 
 Current Known Issues:
- - [number_of_accounts keeps growing](https://github.com/CodaProtocol/coda/issues/1464)
+ - snark assertions when using pos
+
+Ongoing work:
+ - Migrate to postake testing and deprecate posig
 
 Upcoming Work:
  - presentation of work tree to track transactions and snarks as they happen [Viva](https://github.com/anvaka/VivaGraphJS)
- - Migrate to postake testing and deprecate posig
  - testsuite driven tests
  - weekly/nightly results report
 
 Newest First (changelog style)
 
+
 ***
-Template:
-Date: 2019-XX-XX Dayofweek
-* Code: 0.1
-* CI: https://circleci.com/gh/CodaProtocol/coda/
-* PR: https://github.com/CodaProtocol/coda/pull/1440
-* Settings: CODA_PROPOSAL_INTERVAL=60000 OMP_NUM_THREADS=16
+Date: 2019-01-25 Friday
+* Code: 0.1.31902-CI
+* CI: https://circleci.com/gh/CodaProtocol/coda/31902
+* PR: https://github.com/CodaProtocol/coda/pull/1528
+* Settings: CODA_BLOCK_DURATION=60000 OMP_NUM_THREADS=16
 * Hardware: closet
+
+RESOLVED: num_accounts bug
+NEW: Variable name changes, initial stake testing, stake snark assert crash
+
+***
 
 Found bug with number_of_accounts tracking
 
