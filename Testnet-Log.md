@@ -13,6 +13,20 @@ Upcoming Work:
 
 Newest First (changelog style)
 
+***
+Date: Week of 1/28-2/1/2019
+
+Most work done using closet server.
+
+Alternating between high speed (fast hash, no snark, sub second intervals) and slow speed (full snark, 60s intervals) code bases.
+
+High speed is meant to stress/validate proof of stake, epoch bonadaries, etc.
+
+Slow speed is mean to stress full code.
+
+Current best slow speed: 1460 blocks (~24 hours), gives NTP sync error (bizarre on localhost)
+ 
+
 
 ***
 Date: 2019-01-25 Friday
