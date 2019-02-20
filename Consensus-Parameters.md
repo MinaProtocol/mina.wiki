@@ -21,7 +21,7 @@ After **k** blocks we can assume no forks will happen.
 On larger testnets with adversarial attacks, this should generally be large (24), but on small sample testnets this can be small (2). In mainnet **k** should be significantly larger, it is spec'd at 2160 in OP.
 
 ### c
-In good network conditions with atleast 50% of the stake active, we expect to receive at least 1 block every c slots.
+In good network conditions with atleast 50% of the stake active, we expect to receive at least 1 block every **c** slots.
 
 We always use a **c** value of 8.
 
