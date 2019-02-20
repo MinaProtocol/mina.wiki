@@ -1,17 +1,19 @@
 This page is meant to be a living log of coda testnet deployments, tests and results.
 
-Current Known Issues:
- - snark assertions when using pos
+***
+POS Goals for 3/1/2019
+* 5 unique proposers
+* proposers confirm stake shift (moving balances adjusts stake hit rate)
+* proposer goes offline, comes back in x min and picks up
+* each block issues at least 1 transaction (blocks are 75% of slots)
+* no-snarks: pass 10 epochs with k=2 (100x)
+* snarks: pass 10 epochs with k=2 (20x)
+* bonus: <500ms slots working for fastnet testing
 
-Ongoing work:
- - Migrate to postake testing and deprecate posig
+***
 
-Upcoming Work:
- - presentation of work tree to track transactions and snarks as they happen [Viva](https://github.com/anvaka/VivaGraphJS)
- - testsuite driven tests
- - weekly/nightly results report
 
-Newest First (changelog style)
+
 
 ***
 Date: Week of 1/28-2/1/2019
