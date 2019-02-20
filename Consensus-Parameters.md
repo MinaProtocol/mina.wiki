@@ -50,10 +50,10 @@ How many time slots are needed to pass before a new epoch begins.
 (Also referenced as 24k in OP, as **c** is 8).
 
 ### acceptable network delay
-block_window_duration * delta
+acceptable network delay = block_window_duration * delta
 
 ### length per epoch
-block_window_duration * k * c * 3
+length per epoch = block_window_duration * k * c * 3
 
 
 
