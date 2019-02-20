@@ -2,9 +2,6 @@ There are a few consensus parameters in our [proof of stake implementation](http
 
 They are related to parameters described in the [Ouroboros Praos Paper](https://eprint.iacr.org/2017/573.pdf).
 
-23 == 8k
-2 = delta
-
 This document is meant to capture the general behaviors and assumptions behind the parameters.
 
 ## k, c, delta and block_window_duration
@@ -46,15 +43,17 @@ We are able to produce blocks faster than
 
 ## Derived concepts
 
-# slots per epoch
+### slots per epoch
 slots per epoch = k * c * 3
 
 How many time slots are needed to pass before a new epoch begins.
 (Also referenced as 24k in OP.)
 
-# acceptable network delay = block_window_duration * delta
+#### acceptable network delay
+block_window_duration * delta
 
-# length per epoch = block_window_duration * k * c * 3
+#### length per epoch
+block_window_duration * k * c * 3
 
 
 
