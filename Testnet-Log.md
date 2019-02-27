@@ -11,8 +11,13 @@ POS Goals for 3/1/2019
 * bonus: <500ms slots working for fastnet testing
 
 ***
+Date: Week of 2019-02-25
 
-
+* upload utility to copy test data to GCloud
+* block_wait utility to wait for a given block
+* adjusted transaction.py to TRY to issue a new transaction in every block (works in 30s slots)
+* testing 4-proposer networks
+* late joiner testing fails (can only join if off by <k blocks)
 
 
 ***
