@@ -11,6 +11,29 @@ POS Goals for 3/1/2019
 * bonus: <500ms slots working for fastnet testing
 
 ***
+Date: 2019-03-04
+
+PoStake ran successfully for 63.86 hours!
+Passing 39 epochs.
+Blocks passed 4500.
+
+```
+Consensus Configuration:
+    delta = 3
+    k = 8
+    c = 8
+    c_times_k = 64
+    slots_per_epoch = 192
+    slot_duration = 30000
+    epoch_duration = 5760000
+    acceptable_network_delay = 90000
+```
+
+Known bug:
+Would not 'catchup'. (tested late joiners joining when blocks passed was < 2k)
+
+
+***
 Date: Week of 2019-02-25
 
 * upload utility to copy test data to GCloud
