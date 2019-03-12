@@ -133,3 +133,10 @@ sleep infinity
 ```
 
 
+### Communications Ports (TCP/UDP)
+**Q:** What ports are in use by coda?
+
+**A:** The default ports and their functions are listed below.
+
+
+
