@@ -138,5 +138,13 @@ sleep infinity
 
 **A:** The default ports and their functions are listed below.
 
+- TCP 8301 - client/daemon communications
+- TCP 8302 - daemon-to-daemon gossip communications
+- UDP 8303 - coda-kademlia peer port (network discovery)
+
+Other optional ports 
+- TCP 8304 - HTTP/REST Port (deprecated)
+- TCP XXXX - GraphQL Communications (work in progress)
+
 
 
